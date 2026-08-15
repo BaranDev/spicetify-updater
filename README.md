@@ -1,10 +1,12 @@
+
+
 # Spicetify Updater
 
 A simple tool that installs and keeps [Spicetify](https://spicetify.app/) up to date on your computer.
 
 ## How to Use
 
-1. Download the latest version for your system from the [Releases](https://github.com/barandev/spicetify-updater/releases) page.
+1. Download the latest version for your system from the [Releases](https://github.com/barandev/spicetify-updater/releases) page (`spicetify-updater.exe` for Windows, `spicetify-updater-linux` for Linux, or `spicetify-updater-macos` for macOS).
 2. Run it.
 3. Follow the on-screen prompts.
 
